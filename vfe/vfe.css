@@ -317,6 +317,19 @@ body {
 }
 .media-window-body {
     background: #000;
+    min-height: 150px;
+}
+.media-window-body img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+    background: #000;
+    opacity: 0;
+    transition: opacity .25s ease;
+}
+.media-window-body img.loaded {
+    opacity: 1;
 }
 .media-window--image {
     right: 24px;

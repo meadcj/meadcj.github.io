@@ -427,6 +427,7 @@ function openImage(src, title, anchor = 'corner', hotSpotEl = null) {
     img.style.height = 'auto';
     img.style.display = 'block';
     img.onload = () => {
+        img.classList.add('loaded');
         requestAnimationFrame(() => positionWindow(w.el, anchor, hotSpotEl));
     };
     img.onerror = () => {
